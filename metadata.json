@@ -1,0 +1,7 @@
+{
+  "name": "AffirmMe",
+  "description": "A daily affirmation and journaling companion powered by AI to boost mindfulness and positivity.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
